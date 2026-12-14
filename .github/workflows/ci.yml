@@ -18,5 +18,6 @@ jobs:
         with:
           go-version: "1.27.1"
 
-      - name: go version
+      - name: goversion
+        uses: go version
         run: (exit 0)
